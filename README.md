@@ -199,6 +199,7 @@ _Additional software leveraged in the final solution._
 - [EasyPost](https://www.easypost.com) - Create labels in a few clicks and save up to 74% or use our modern Shipping API with tracking, address verification, and customs for USPS, FedEx, UPS, DHL, plus many more.
 - [ShipEngine](https://www.shipengine.com) - Discover the new standard in multi-carrier shipping and logistics.
 - [Shippo](https://goshippo.com) - The absolute best rates from top carriers and everything you need for professional shipping in one place.
+- [ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/) - Free browser-local toolkit with 6-digit WCO HS lookup, DDP/CIF/FOB landed-cost calculator, LCL hidden-fee audit, ISO 2859-1 AQL planner, and 18-digit China USCC verifier.
 - [ShipStation](https://www.shipstation.com) - The Multichannel Order and Delivery Management Platform With 100+ Integrations.
 
 ### Subscriptions
@@ -235,6 +236,7 @@ _Additional software leveraged in the final solution._
 _Blogs covering ecommerce and composable commerce._
 
 - [Aries Solutions Blog](https://ariessolutions.io/blog) - Insights on composable commerce implementation and MACH architecture.
+- [ChinaBrandPath USCC Export Benchmark](https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/) - Empirical benchmark of 1,190 Chinese export brands comparing direct manufacturers versus OEM brand firms.
 - [commercetools Blog](https://commercetools.com/blog) - Insights on MACH architecture and composable commerce from the company that coined headless commerce.
 - [Composable.com](https://composable.com/insights) - Industry insights and news on composable commerce.
 - [James Luterek](https://jamesluterek.com) - Thoughts on ecommerce technology and digital transformation.
