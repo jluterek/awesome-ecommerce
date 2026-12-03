@@ -131,6 +131,7 @@ _Additional software leveraged in the final solution._
 ### Analytics
 
 - [Fathom Analytics](https://usefathom.com) - Your website analytics should be simple, fast and privacy-focused.
+- [Free Shopify Store Checker](https://agent.zbang.net/tools/shopify-store-checker/?ref=awesome-ecommerce) - Paste up to 5 domains to see which are Shopify stores, with each store's country and currency, read from the public `/meta.json` every storefront publishes. No sign-up.
 - [Google Analytics](https://analytics.google.com) - Leading free analytics solution.
 
 ### Authentication
