@@ -200,6 +200,7 @@ _Additional software leveraged in the final solution._
 - [ShipEngine](https://www.shipengine.com) - Discover the new standard in multi-carrier shipping and logistics.
 - [Shippo](https://goshippo.com) - The absolute best rates from top carriers and everything you need for professional shipping in one place.
 - [ShipStation](https://www.shipstation.com) - The Multichannel Order and Delivery Management Platform With 100+ Integrations.
+- [tiktok-shop-fee-data-2026](https://github.com/qq136692547-cmyk/tiktok-shop-fee-data-2026) - MIT-licensed JSON/CSV dataset and zero-dependency Node CLI for 2026 TikTok Shop US referral, FBT fulfillment, storage, and return fees.
 
 ### Subscriptions
 
