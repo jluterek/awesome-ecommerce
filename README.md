@@ -132,6 +132,7 @@ _Additional software leveraged in the final solution._
 
 - [Fathom Analytics](https://usefathom.com) - Your website analytics should be simple, fast and privacy-focused.
 - [Google Analytics](https://analytics.google.com) - Leading free analytics solution.
+- [Seller Tool Shed](https://sellertoolshed.com/) - Free calculators for estimating marketplace fees, shipping costs and profit on individual orders.
 
 ### Authentication
 
