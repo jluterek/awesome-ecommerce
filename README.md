@@ -143,6 +143,7 @@ _Additional software leveraged in the final solution._
 - [Bolt](https://www.bolt.com) - One Click Checkout.
 - [CartQL](https://cartql.com) - GraphQL shopping cart and checkout API built to work with your existing inventory.
 - [Foxy](https://foxy.io) - Foxy's hosted cart and payment page allow you to sell anything, using your existing website or platform.
+- [Openbuy](https://github.com/borjasolerme/Openbuy) - Open-source SDK that decides whether an AI agent can pay at your checkout, with spending limits, buyer approval and a signed receipt for each payment.
 - [Snipcart](https://snipcart.com) - Add a shopping cart to any website.
 
 ### Cloud Hosting
