@@ -128,6 +128,8 @@ _Additional software leveraged in the final solution._
 - [Commission Junction](https://www.cj.com/) - Thrive in the world's largest and most established affiliate marketing ecosystem.
 - [LinkConnector](https://www.linkconnector.com/) - Leading Affiliate Marketing Network whose nimble infrastructure provides the technology and gateway for online merchants to grow brands.
 
+- [IMBA Wallet CPA](https://cpa.imbawallet.com/) - Direct advertiser affiliate program (40% Lifetime Revenue Share, 30-day attribution, native S2S postbacks for Keitaro/Binom/Voluum/RedTrack, $50 min USDT TRC-20 payouts) across virtual Visa/MC cards, 150+ country travel eSIMs, and 20,000+ digital gift cards.
+
 ### Analytics
 
 - [Fathom Analytics](https://usefathom.com) - Your website analytics should be simple, fast and privacy-focused.
