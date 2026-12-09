@@ -67,6 +67,7 @@ _Core software that enables ecommerce._
 
 ### Commerce Platform
 
+- [Basklee](https://basklee.com/en) - Hosted commerce platform with a visual storefront builder, seller dashboards for multi-vendor marketplaces, and a documented headless API for custom storefronts.
 - [BigCommerce](https://www.bigcommerce.com) - MACH Alliance member with Catalyst open-source storefront and flexible APIs.
 - [commercetools](https://commercetools.com) - MACH founding member and the company that coined "Headless Commerce" with APIs geared towards enterprise clients.
 - [Kibo](https://kibocommerce.com) - MACH Alliance member providing unified commerce platform with OMS and ecommerce capabilities.
