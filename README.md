@@ -140,6 +140,7 @@ _Additional software leveraged in the final solution._
 
 ### Cart and Checkout
 
+- [AllRatesToday Currency Switcher](https://github.com/AllRates-Today/allratestoday-currency-switcher) - Open-source WooCommerce plugin that lets shoppers browse and pay in their own currency.
 - [Bolt](https://www.bolt.com) - One Click Checkout.
 - [CartQL](https://cartql.com) - GraphQL shopping cart and checkout API built to work with your existing inventory.
 - [Foxy](https://foxy.io) - Foxy's hosted cart and payment page allow you to sell anything, using your existing website or platform.
