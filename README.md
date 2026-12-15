@@ -196,6 +196,7 @@ _Additional software leveraged in the final solution._
 
 ### Shipping and Fulfillment
 
+- [CSV Quantity Check Pack](https://zhangster573.gumroad.com/l/csv-quantity-check) - USD 29 offline Python tool comparing prepared order and warehouse-event quantities by exact order ID and SKU, with source-row reports. Python 3.10+; no API integration; up to 500 order rows and 1,000 event rows.
 - [EasyPost](https://www.easypost.com) - Create labels in a few clicks and save up to 74% or use our modern Shipping API with tracking, address verification, and customs for USPS, FedEx, UPS, DHL, plus many more.
 - [ShipEngine](https://www.shipengine.com) - Discover the new standard in multi-carrier shipping and logistics.
 - [Shippo](https://goshippo.com) - The absolute best rates from top carriers and everything you need for professional shipping in one place.
