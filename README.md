@@ -200,6 +200,7 @@ _Additional software leveraged in the final solution._
 - [ShipEngine](https://www.shipengine.com) - Discover the new standard in multi-carrier shipping and logistics.
 - [Shippo](https://goshippo.com) - The absolute best rates from top carriers and everything you need for professional shipping in one place.
 - [ShipStation](https://www.shipstation.com) - The Multichannel Order and Delivery Management Platform With 100+ Integrations.
+- [thermal-label-4x6-check](https://github.com/lsustc/thermal-label-4x6-check) - Open-source (MIT) zero-dependency Python CLI and local browser tool for read-only 4×6 thermal shipping label PDF page-box preflight and 203/300 DPI Fit-to-Page scaling checks.
 
 ### Subscriptions
 
