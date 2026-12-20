@@ -144,6 +144,7 @@ _Additional software leveraged in the final solution._
 - [CartQL](https://cartql.com) - GraphQL shopping cart and checkout API built to work with your existing inventory.
 - [Foxy](https://foxy.io) - Foxy's hosted cart and payment page allow you to sell anything, using your existing website or platform.
 - [Snipcart](https://snipcart.com) - Add a shopping cart to any website.
+- [Zybric Wholesale Tiers & MOQ](https://apps.shopify.com/zybric-wholesale-tiers-moq) - Server-side Shopify Functions app enforcing tag-based wholesale pricing tiers, case-pack multiples, and order minimums at checkout (including Shop Pay and Buy Now).
 
 ### Cloud Hosting
 
