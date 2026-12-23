@@ -178,6 +178,7 @@ _Additional software leveraged in the final solution._
 - [Adyen](https://www.adyen.com) - MACH Alliance member providing unified payments platform for global commerce.
 - [Checkout.com](https://www.checkout.com) - Enterprise payments platform with global coverage and flexible APIs.
 - [Stripe](https://stripe.com) - MACH Alliance member and developer-first payments infrastructure for internet commerce.
+- [SwapRoute Pay](https://botshelfvampire.github.io/pay/) - Non-custodial stablecoin payment links, QR codes and a payment button for receiving USDC or USDT, paid directly to the merchant wallet (0.25% fee).
 
 ### Product Information Management
 
