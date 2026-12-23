@@ -73,6 +73,7 @@ _Core software that enables ecommerce._
 - [MedusaJS](https://github.com/medusajs) - Open-source JavaScript API-commerce software.
 - [Saleor](https://github.com/saleor/saleor) - An open-source API-commerce platform built with Python, Django, and React.
 - [SCAYLE](https://scayle.com) - Enterprise commerce platform built for high-growth brands and retailers.
+- [Shopmint](https://shopmint.app/en/) - Hosted online store created and kept up to date from plain-language requests (products, prices, promotions), with card checkout, for merchants who do not want to run a platform themselves.
 - [Shopware](https://www.shopware.com) - Open-source composable commerce platform for B2B and B2C.
 - [Unchained Engine](https://github.com/unchainedshop/unchained) - Open-source headless GraphQL commerce framework for Node.js.
 
