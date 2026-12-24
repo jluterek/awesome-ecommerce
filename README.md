@@ -143,6 +143,7 @@ _Additional software leveraged in the final solution._
 - [Bolt](https://www.bolt.com) - One Click Checkout.
 - [CartQL](https://cartql.com) - GraphQL shopping cart and checkout API built to work with your existing inventory.
 - [Foxy](https://foxy.io) - Foxy's hosted cart and payment page allow you to sell anything, using your existing website or platform.
+- [Plandalf](https://plandalf.com) - Branded checkouts for your existing website, with order bumps, upsells and payment plans, paid into your own Stripe account.
 - [Snipcart](https://snipcart.com) - Add a shopping cart to any website.
 
 ### Cloud Hosting
