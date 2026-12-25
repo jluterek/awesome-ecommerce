@@ -226,6 +226,7 @@ _Additional software leveraged in the final solution._
 - [Avalara](https://www.avalara.com) - Simplify tax compliance with automation.
 - [TaxCloud](https://taxcloud.com) - Worry-Free Sales Tax.
 - [TaxJar](https://www.taxjar.com) - Sales Tax Compliance Made Effortless.
+- [VAT GPT](https://vatgpt.de/en) - German tax software in the browser for online sellers on Amazon and eBay, self-employed people and small businesses. It prepares advance VAT returns, annual VAT returns, EÜR (income surplus statement), trade tax and income tax returns and, with VAT GPT Pro, sends them to the tax office through ELSTER. With VAT GPT Pro it sends OSS returns directly to the Federal Central Tax Office (BZSt).
 
 ---
 
