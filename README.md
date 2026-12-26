@@ -182,6 +182,7 @@ _Additional software leveraged in the final solution._
 ### Product Information Management
 
 - [Akeneo](https://www.akeneo.com) - MACH Alliance member helping create superior product experiences.
+- [Amazon Listing Suppression Guard](https://velvetjourneys.github.io/amazon-listing-suppression-guard/) - Free, MIT open-source browser-local QA tool for Amazon digital-shelf compliance: pure-white RGB(255,255,255) main images, 85% fill, 50-SKU batch CSV, and 249-byte UTF-8 backend search terms with zero file uploads.
 - [Salsify](https://www.salsify.com) - Commerce Experience Management for the Digital Shelf.
 
 ### Promotions
