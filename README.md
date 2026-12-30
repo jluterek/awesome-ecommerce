@@ -223,6 +223,7 @@ _Additional software leveraged in the final solution._
 
 ### Tax
 
+- [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) - Local-first EU and UK Amazon VAT invoice and promo tax-base auditor.
 - [Avalara](https://www.avalara.com) - Simplify tax compliance with automation.
 - [TaxCloud](https://taxcloud.com) - Worry-Free Sales Tax.
 - [TaxJar](https://www.taxjar.com) - Sales Tax Compliance Made Effortless.
