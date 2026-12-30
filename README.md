@@ -176,6 +176,7 @@ _Additional software leveraged in the final solution._
 ### Payments
 
 - [Adyen](https://www.adyen.com) - MACH Alliance member providing unified payments platform for global commerce.
+- [ChargebackDesk](https://thechargebackdesk.com) - Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses.
 - [Checkout.com](https://www.checkout.com) - Enterprise payments platform with global coverage and flexible APIs.
 - [Stripe](https://stripe.com) - MACH Alliance member and developer-first payments infrastructure for internet commerce.
 
