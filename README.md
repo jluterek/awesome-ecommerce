@@ -120,6 +120,7 @@ _Additional software leveraged in the final solution._
 - [Google Vertex AI](https://cloud.google.com/vertex-ai) - Unified ML platform for building and deploying AI-powered commerce experiences.
 - [Nosto](https://www.nosto.com) - AI-powered commerce experience platform for personalization and merchandising.
 - [OpenAI](https://openai.com) - AI research company providing GPT models for commerce automation and customer engagement.
+- [Rentshelf](https://rentshelf.app) - Shopify rental app with a 23-tool remote MCP server (OAuth2, Streamable HTTP) for checking availability, quotes, bookings and returns from Claude, ChatGPT and Cursor.
 - [RivalHound](https://www.rivalhound.com) - AI ranking analysis and sentiment tracking.
 - [Rokt](https://www.rokt.com) - AI-powered ecommerce technology for transaction moments and relevant offers.
 
