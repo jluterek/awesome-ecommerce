@@ -211,6 +211,7 @@ _Additional software leveraged in the final solution._
 
 - [HelpScout](https://www.helpscout.com) - An all-in-one customer service platform that helps you balance everything your customers need to be happy.
 - [Intercom](https://www.intercom.com) - The Business Messenger you and your customers will love.
+- [QuatroChat](https://quatrochat.com) - AI chatbot and live chat for online shops and websites that answers from the site's pages and FAQs, recommends products from a Google Shopping feed, and hands conversations to a shared team inbox.
 - [Zendesk](https://www.zendesk.com) - Customer service platform to meet customer needs, set your team up for success, and keep your business in sync.
 
 ### System Integrators
